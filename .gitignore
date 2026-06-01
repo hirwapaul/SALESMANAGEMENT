@@ -1,0 +1,11 @@
+# Ignore node modules and local environment files
+node_modules/
+**/node_modules/
+package-lock.json
+npm-debug.log*
+.yarn-integrity
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/
